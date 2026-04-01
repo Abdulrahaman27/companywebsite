@@ -1,0 +1,149 @@
+﻿@{
+    ViewData["Title"] = "BlogDetails";
+    ViewData["BodyClass"] = "BlogDetails-page";
+}
+
+<main class="main">
+
+    <div class="page-title accent-background">
+        <div class="container d-lg-flex justify-content-between align-items-center">
+            <h1 class="mb-2 mb-lg-0">Blog Details</h1>
+            <nav class="breadcrumbs">
+                <ol>
+                    <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li class="current">Blog Details</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+
+            <div class="col-lg-8">
+
+                <section class="blog-details section">
+                    <div class="container">
+
+                        <article class="article">
+
+                            <div class="post-img">
+                                <img src="~/assets/img/blog/blog-1.jpg" class="img-fluid" />
+                            </div>
+
+                            <h2 class="title">
+                                Dolorum optio tempore voluptas dignissimos cumque fuga
+                            </h2>
+
+                            <div class="meta-top">
+                                <ul>
+                                    <li><i class="bi bi-person"></i> John Doe</li>
+                                    <li><i class="bi bi-clock"></i> Jan 1, 2022</li>
+                                    <li><i class="bi bi-chat-dots"></i> 12 Comments</li>
+                                </ul>
+                            </div>
+
+                            <div class="content">
+                                <p>
+                                    Similique neque nam consequuntur ad non maxime aliquam quas...
+                                </p>
+
+                                <blockquote>
+                                    <p>
+                                        Et vero doloremque tempore voluptatem ratione vel aut.
+                                    </p>
+                                </blockquote>
+
+                                <p>
+                                    Sed quo laboriosam qui architecto...
+                                </p>
+
+                                <img src="~/assets/img/blog/blog-inside-post.jpg" class="img-fluid" />
+
+                                <h3>Ut repellat blanditiis</h3>
+                                <p>
+                                    Rerum ea est assumenda pariatur quasi et quam...
+                                </p>
+                            </div>
+
+                            <div class="meta-bottom">
+                                <i class="bi bi-folder"></i>
+                                <ul class="cats">
+                                    <li><a href="#">Business</a></li>
+                                </ul>
+
+                                <i class="bi bi-tags"></i>
+                                <ul class="tags">
+                                    <li><a href="#">Creative</a></li>
+                                    <li><a href="#">Marketing</a></li>
+                                </ul>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+               
+                <section class="blog-comments section">
+                    <div class="container">
+                        <h4>8 Comments</h4>
+
+                        <div class="comment d-flex">
+                            <img src="~/assets/img/blog/comments-1.jpg" class="me-3" width="60" />
+                            <div>
+                                <h5>Georgia Reader</h5>
+                                <p>Et rerum totam nisi...</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="comment-form section">
+                    <div class="container">
+
+                        <h4>Post Comment</h4>
+
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" />
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" />
+                                </div>
+                            </div>
+
+                            <textarea class="form-control mt-3" placeholder="Your Comment"></textarea>
+
+                            <button class="btn btn-primary mt-3">Post Comment</button>
+                        </form>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="widgets-container">
+
+                    <div class="widget-item text-center">
+                        <img src="~/assets/img/blog/blog-author.jpg" class="rounded-circle mb-2" width="100" />
+                        <h4>Jane Smith</h4>
+                        <p>Short author bio...</p>
+                    </div>
+
+                    <div class="widget-item">
+                        <h3>Search</h3>
+                        <input type="text" class="form-control" />
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</main>
